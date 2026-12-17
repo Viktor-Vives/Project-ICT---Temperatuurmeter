@@ -1,0 +1,37 @@
+﻿<Window x:Class="Temp_Reader_V1._01.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Arduino Temperatuurlezer"
+        Height="300" Width="400">
+
+    <StackPanel Margin="20">
+
+        <Button Content="Verbinden"
+                Click="Verbinden_Click"
+                Height="35"
+                Margin="5"/>
+
+        <Button Content="Temperatuur lezen"
+                Click="TemperatuurLezen_Click"
+                Height="35"
+                Margin="5"/>
+
+        <Button Content="Verbinding sluiten"
+                Click="VerbindingSluiten_Click"
+                Height="35"
+                Margin="5"/>
+
+
+        <Grid Margin="5" Height="100">
+            <Label Name="lblTemperatuur" BorderBrush="Black" Content="-,- °C" HorizontalAlignment="Left" Height="23" Margin="217,3,0,0" VerticalAlignment="Top" Width="57"/>
+            <TextBlock x:Name="TemperatuurValue" HorizontalAlignment="Left" Margin="91,8,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="23" Width="84"><Run Text="Temperatuur"/><Run Language="nl-be" Text=":"/></TextBlock>
+            <TextBlock x:Name="MaxTemp" HorizontalAlignment="Left" Margin="91,0,0,0" TextWrapping="Wrap" VerticalAlignment="Center" Height="24" Width="102"><Run Text="Max Temperatuur"/><Run Language="nl-be" Text=":"/></TextBlock>
+            <Label x:Name="lblmax" BorderBrush="Black" Content="-,- °C" HorizontalAlignment="Left" Height="23" Margin="217,32,0,0" VerticalAlignment="Top" Width="57"/>
+
+
+
+        </Grid>
+
+    </StackPanel>
+
+</Window>

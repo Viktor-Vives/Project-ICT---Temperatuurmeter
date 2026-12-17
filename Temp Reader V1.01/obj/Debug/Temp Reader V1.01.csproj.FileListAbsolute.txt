@@ -1,0 +1,14 @@
+C:\Users\vikto\source\repos\Temp Reader V1.01\bin\Debug\Temp Reader V1.01.exe.config
+C:\Users\vikto\source\repos\Temp Reader V1.01\bin\Debug\Temp Reader V1.01.exe
+C:\Users\vikto\source\repos\Temp Reader V1.01\bin\Debug\Temp Reader V1.01.pdb
+C:\Users\vikto\source\repos\Temp Reader V1.01\obj\Debug\Temp Reader V1.01.csproj.AssemblyReference.cache
+C:\Users\vikto\source\repos\Temp Reader V1.01\obj\Debug\MainWindow.baml
+C:\Users\vikto\source\repos\Temp Reader V1.01\obj\Debug\MainWindow.g.cs
+C:\Users\vikto\source\repos\Temp Reader V1.01\obj\Debug\App.g.cs
+C:\Users\vikto\source\repos\Temp Reader V1.01\obj\Debug\Temp Reader V1.01_MarkupCompile.cache
+C:\Users\vikto\source\repos\Temp Reader V1.01\obj\Debug\Temp Reader V1.01.g.resources
+C:\Users\vikto\source\repos\Temp Reader V1.01\obj\Debug\Temp_Reader_V1._01.Properties.Resources.resources
+C:\Users\vikto\source\repos\Temp Reader V1.01\obj\Debug\Temp Reader V1.01.csproj.GenerateResource.cache
+C:\Users\vikto\source\repos\Temp Reader V1.01\obj\Debug\Temp Reader V1.01.csproj.CoreCompileInputs.cache
+C:\Users\vikto\source\repos\Temp Reader V1.01\obj\Debug\Temp Reader V1.01.exe
+C:\Users\vikto\source\repos\Temp Reader V1.01\obj\Debug\Temp Reader V1.01.pdb
