@@ -1,2 +1,2 @@
-# Project-ICT---Temperatuurmeter
-Het doel is om een werkende temperatuurmeter te bouwen die op een eenvoudige en overzichtelijke manier de temperatuur kan meten en tonen. Met dit project wil ik oefenen met het uitlezen van een sensor, het programmeren van een microcontroller en het aansturen van een LCD-scherm
+# Project-ICT---Arduino Temperatuurmeter
+Het doel van dit project is om met een Arduino UNO R4, een MCP9700AE-temperatuursensor, een 16x2 LCD-scherm en de ingebouwde LED-matrix een werkende temperatuurmeter te bouwen. De temperatuur wordt gemeten en weergegeven op het LCD-scherm en de LED-matrix. Daarnaast worden de meetwaarden doorgestuurd naar een C# WPF-applicatie op de computer. Met dit project wil ik oefenen met het uitlezen van sensoren, het programmeren van een microcontroller, het aansturen van displays en seriële communicatie.
